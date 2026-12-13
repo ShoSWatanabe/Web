@@ -6,6 +6,8 @@ import vid1 from "../assets/aboutPage/vip/vid1.mp4";
 import vid2 from "../assets/aboutPage/vip/vid2.mp4";
 import vid3 from "../assets/aboutPage/vip/VIPRobotArm.mp4";
 import vipImg1 from "../assets/aboutPage/vip/vipTeamImg.jpg";
+import vipEduFest from "../assets/aboutPage/vip/EduFest.jpeg";
+import vipDoorOpen from "../assets/aboutPage/vip/doorOpen.mp4";
 
 // MtrnSoc media
 import mtrnlogo from "../assets/aboutPage/mtrnsoc/mtrnlogo.jpg";
@@ -32,8 +34,8 @@ import beacon from "../assets/aboutPage/ant61/antPic5.jpg";
 import beaconVib from "../assets/aboutPage/ant61/antPic6.jpg";
 
 function About({ isMobile }: { isMobile: boolean }) {
-  const vipVid = [vid1, vid2, vid3, vipImg1];
-  const vipIsVid = [true, true, true, false];
+  const vipVid = [vid1, vid2, vid3, vipImg1, vipEduFest, vipDoorOpen];
+  const vipIsVid = [true, true, true, false, false, true];
 
   const ant61Photos = [
     groupPhoto1,
@@ -147,7 +149,7 @@ function About({ isMobile }: { isMobile: boolean }) {
           >
             <a
               className="flex items-center hover:bg-gray-200 px-2 py-1 rounded-[0.5rem]"
-              href="https://www.unsw.edu.au/challeng/vertically-integrated-projects/explore-vertically-integrated-projects/ai-4-everyone"
+              href="https://unswrobocuprescue.vercel.app/"
               target="_blank"
             >
               <img
@@ -157,7 +159,7 @@ function About({ isMobile }: { isMobile: boolean }) {
               />
               <h2 className="text-[1.2rem] ml-2">UNSW - Robots@Rescue</h2>
             </a>
-            <h3 className="text-gray-500">February 2026 - November 2026</h3>
+            <h3 className="text-gray-500">February 2026 - December 2026</h3>
           </div>
           <ul className="list-disc px-4">
             <li>
@@ -167,6 +169,10 @@ function About({ isMobile }: { isMobile: boolean }) {
             <li>
               Worked with the Unitree D1 Arm, applying forward and inverse
               kinematics.
+            </li>
+            <li>
+              By mounting the RealSence camera on the the D1 arm, we worked as a
+              group to detect door handles and open them.
             </li>
           </ul>
         </AboutBlock>
