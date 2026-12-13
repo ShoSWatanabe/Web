@@ -1,4 +1,4 @@
-import Vip from "./about/vip";
+import Vip from "./about/Vip";
 import Ant61 from "./about/Ant61";
 import Mtrnsoc from "./about/Mtrnsoc";
 import Education from "./about/Education";
